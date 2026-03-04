@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-page="project-cassie-rl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robotics Reinforcement Learning | Nicho Portfolio</title>
+  <meta name="description" content="Detailed project page for the robotics deep reinforcement learning project with Agility Cassie.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scripts/app.js"></script>
+</head>
+<body class="is-entering">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="index.html" data-nav-link>
+      <span class="brand-dot"></span>
+      <span>Nicho // Portfolio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" data-nav-link>Home</a>
+      <a href="projects.html" data-nav-link>Projects</a>
+      <a href="lab.html" data-nav-link>Black Hole Lab</a>
+      <a href="snake-lab.html" data-nav-link>Snake Lab</a>
+      <a href="about.html" data-nav-link>About</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section-card reveal">
+      <p class="eyebrow">Solo Project</p>
+      <h1 class="page-title">Robotics Reinforcement Learning</h1>
+      <p class="subtitle">Independent Research Project</p>
+      <div class="hero-actions">
+        <a class="btn btn-ghost" href="projects.html" data-nav-link>Back to Projects</a>
+      </div>
+    </section>
+
+    <section class="detail-grid reveal">
+      <article class="panel">
+        <h2>Project Scope</h2>
+        <p>
+          Trained a deep RL locomotion policy for Agility Cassie in NVIDIA Isaac Sim/Lab with focus on
+          stable standing/walking, low drift, and disturbance resilience.
+        </p>
+        <ul class="detail-list">
+          <li>Targeted robust behavior under randomized external pushes.</li>
+          <li>Designed training for natural multi-joint coordination.</li>
+          <li>Prioritized reliable recovery behavior over brittle high-speed policies.</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <h2>Resume Highlights</h2>
+        <ul class="detail-list">
+          <li>Trained a deep RL policy for Agility Cassie in NVIDIA Isaac Sim/Lab to achieve stable walking and standing with low drift and reliable push recovery under randomized external disturbances.</li>
+          <li>Built the simulation pipeline with on-the-fly disturbance injection, targeted reward shaping, and actuator tuning/action smoothing to promote natural, multi-joint coordination and robust balance.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Media</h2>
+      <p class="subtitle">Training architecture and robustness validation flow from the RL pipeline.</p>
+      <div class="media-grid">
+        <figure class="media-card">
+          <svg class="media-svg" viewBox="0 0 720 360" role="img" aria-label="RL training loop diagram">
+            <defs>
+              <marker id="cassie-arrow-1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(181, 205, 235, 0.78)"></path>
+              </marker>
+            </defs>
+
+            <rect x="66" y="142" width="164" height="78" rx="8"></rect>
+            <rect x="278" y="50" width="164" height="78" rx="8"></rect>
+            <rect x="490" y="142" width="164" height="78" rx="8"></rect>
+            <rect x="278" y="236" width="164" height="78" rx="8"></rect>
+            <rect x="278" y="142" width="164" height="78" rx="8"></rect>
+
+            <line x1="230" y1="181" x2="278" y2="181" marker-end="url(#cassie-arrow-1)"></line>
+            <line x1="360" y1="128" x2="360" y2="142" marker-end="url(#cassie-arrow-1)"></line>
+            <line x1="442" y1="181" x2="490" y2="181" marker-end="url(#cassie-arrow-1)"></line>
+            <line x1="572" y1="220" x2="572" y2="275" marker-end="url(#cassie-arrow-1)"></line>
+            <line x1="490" y1="275" x2="360" y2="275" marker-end="url(#cassie-arrow-1)"></line>
+            <line x1="278" y1="275" x2="148" y2="220" marker-end="url(#cassie-arrow-1)"></line>
+
+            <text x="148" y="181">
+              <tspan x="148" dy="-7">Policy</tspan>
+              <tspan x="148" dy="16">Network</tspan>
+            </text>
+            <text x="360" y="89">
+              <tspan x="360" dy="-7">Isaac Sim</tspan>
+              <tspan x="360" dy="16">Environment</tspan>
+            </text>
+            <text x="360" y="181">
+              <tspan x="360" dy="-7">Disturbance</tspan>
+              <tspan x="360" dy="16">Injector</tspan>
+            </text>
+            <text x="572" y="181">
+              <tspan x="572" dy="-7">Rollout</tspan>
+              <tspan x="572" dy="16">Buffer</tspan>
+            </text>
+            <text x="360" y="275">
+              <tspan x="360" dy="-7">PPO Update</tspan>
+              <tspan x="360" dy="16">Reward + Value</tspan>
+            </text>
+          </svg>
+          <figcaption>Policy training loop with simulation rollout and iterative reward/value optimization.</figcaption>
+        </figure>
+        <figure class="media-card">
+          <svg class="media-svg" viewBox="0 0 720 360" role="img" aria-label="Disturbance validation flow">
+            <defs>
+              <marker id="cassie-arrow-2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(181, 205, 235, 0.78)"></path>
+              </marker>
+            </defs>
+
+            <rect x="52" y="70" width="170" height="78" rx="8"></rect>
+            <rect x="276" y="70" width="170" height="78" rx="8"></rect>
+            <rect x="500" y="70" width="170" height="78" rx="8"></rect>
+            <rect x="164" y="216" width="190" height="78" rx="8"></rect>
+            <rect x="388" y="216" width="190" height="78" rx="8"></rect>
+
+            <line x1="222" y1="109" x2="276" y2="109" marker-end="url(#cassie-arrow-2)"></line>
+            <line x1="446" y1="109" x2="500" y2="109" marker-end="url(#cassie-arrow-2)"></line>
+            <line x1="360" y1="148" x2="360" y2="216" marker-end="url(#cassie-arrow-2)"></line>
+            <line x1="354" y1="255" x2="388" y2="255" marker-end="url(#cassie-arrow-2)"></line>
+
+            <text x="137" y="109">
+              <tspan x="137" dy="-7">Push Profile</tspan>
+              <tspan x="137" dy="16">Generator</tspan>
+            </text>
+            <text x="361" y="109">
+              <tspan x="361" dy="-7">Evaluation</tspan>
+              <tspan x="361" dy="16">Episodes</tspan>
+            </text>
+            <text x="585" y="109">
+              <tspan x="585" dy="-7">Recovery</tspan>
+              <tspan x="585" dy="16">Rollouts</tspan>
+            </text>
+            <text x="259" y="255">
+              <tspan x="259" dy="-7">Drift + Stability</tspan>
+              <tspan x="259" dy="16">Metrics</tspan>
+            </text>
+            <text x="483" y="255">
+              <tspan x="483" dy="-7">Policy</tspan>
+              <tspan x="483" dy="16">Retuning</tspan>
+            </text>
+          </svg>
+          <figcaption>Push-disturbance evaluation matrix used for recovery and drift behavior checks.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Nicho Portfolio</p>
+  </footer>
+</body>
+</html>

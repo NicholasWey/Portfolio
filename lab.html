@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-page="lab">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black Hole Lab | Nicho Portfolio Dashboard</title>
+  <meta name="description" content="Interactive browser version of the BlackHoleSim shader.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scripts/app.js"></script>
+  <script defer src="scripts/lab.js"></script>
+</head>
+<body class="is-entering">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="index.html" data-nav-link>
+      <span class="brand-dot"></span>
+      <span>Nicho // Portfolio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" data-nav-link>Home</a>
+      <a href="projects.html" data-nav-link>Projects</a>
+      <a href="lab.html" data-nav-link>Black Hole Lab</a>
+      <a href="snake-lab.html" data-nav-link>Snake Lab</a>
+      <a href="about.html" data-nav-link>About</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section-card reveal">
+      <p class="eyebrow">Interactive Demo</p>
+      <h1 class="page-title">Black Hole Lab (WebGL2)</h1>
+      <p class="subtitle">
+        Drag to orbit, scroll to zoom. This page reuses your shader logic in-browser with runtime controls.
+        If your browser blocks WebGL2, the status panel below will show the compile/runtime error.
+      </p>
+    </section>
+
+    <section class="lab-layout reveal">
+      <article class="lab-canvas-wrap">
+        <canvas id="blackhole-canvas" aria-label="Black hole simulation canvas"></canvas>
+        <div class="lab-overlay">
+          <span id="lab-fps">FPS: --</span>
+          <span id="lab-res">Resolution: --</span>
+        </div>
+      </article>
+
+      <aside class="lab-controls panel">
+        <div class="control-group">
+          <label for="quality">Quality</label>
+          <select id="quality">
+            <option value="1">Performance</option>
+            <option value="2" selected>Balanced</option>
+            <option value="3">Cinematic</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="exposure">Exposure</label>
+          <input id="exposure" type="range" min="0.5" max="3.5" step="0.01" value="1.52">
+        </div>
+
+        <div class="control-group">
+          <label for="voxel-size">Voxel Size</label>
+          <input id="voxel-size" type="range" min="0.08" max="0.8" step="0.01" value="0.28">
+        </div>
+
+        <div class="switch-row">
+          <label for="spin-mode"><span>Spinning Mode</span><input id="spin-mode" type="checkbox"></label>
+          <label for="kerr-mode"><span>Full Kerr (Exp.)</span><input id="kerr-mode" type="checkbox"></label>
+          <label for="grid-mode"><span>Gravity Grid</span><input id="grid-mode" type="checkbox"></label>
+          <label for="voxel-mode"><span>Voxel Mode</span><input id="voxel-mode" type="checkbox"></label>
+          <label for="pause-time"><span>Pause Time</span><input id="pause-time" type="checkbox"></label>
+        </div>
+
+        <button id="reset-view" class="btn btn-ghost" type="button">Reset Camera</button>
+        <p id="lab-status" class="status">Initializing shader…</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Nicho Portfolio</p>
+  </footer>
+</body>
+</html>

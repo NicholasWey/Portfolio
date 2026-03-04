@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-page="home">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicho Portfolio Dashboard</title>
+  <meta name="description" content="Modern project dashboard and portfolio site with an interactive black hole lab.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scripts/app.js"></script>
+  <script defer src="scripts/projects.js"></script>
+</head>
+<body class="is-entering">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="index.html" data-nav-link>
+      <span class="brand-dot"></span>
+      <span>Nicho // Portfolio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" data-nav-link>Home</a>
+      <a href="projects.html" data-nav-link>Projects</a>
+      <a href="lab.html" data-nav-link>Black Hole Lab</a>
+      <a href="snake-lab.html" data-nav-link>Snake Lab</a>
+      <a href="about.html" data-nav-link>About</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero reveal">
+      <p class="eyebrow">Software + Simulation Portfolio</p>
+      <h1>Builds that mix physics, graphics, and practical engineering.</h1>
+      <p class="hero-copy">
+        A modern dashboard for showcasing active projects, experiments, and deep dives.
+        Includes a browser-native black hole renderer inspired by your desktop simulation.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="projects.html" data-nav-link>View Projects</a>
+        <a class="btn btn-ghost" href="lab.html" data-nav-link>Launch Black Hole Lab</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid reveal">
+      <article class="kpi-card glass">
+        <p class="kpi-label">Core Focus</p>
+        <p class="kpi-value">Real-Time Simulation</p>
+      </article>
+      <article class="kpi-card glass">
+        <p class="kpi-label">Primary Stack</p>
+        <p class="kpi-value">Python, GLSL, WebGL</p>
+      </article>
+      <article class="kpi-card glass">
+        <p class="kpi-label">Portfolio Type</p>
+        <p class="kpi-value">Interactive Dashboard</p>
+      </article>
+    </section>
+
+    <section class="spotlight reveal">
+      <div class="spotlight-copy">
+        <p class="eyebrow">Featured</p>
+        <h2>Black Hole Sim, now in the browser.</h2>
+        <p>
+          Orbit the camera, switch quality presets, and toggle spin/grid/voxel modes in a WebGL
+          lab page driven by your existing shader logic.
+        </p>
+      </div>
+      <a class="feature-card glass" href="lab.html" data-nav-link>
+        <span class="feature-badge">Interactive Demo</span>
+        <strong>Open Black Hole Lab</strong>
+        <span>Explore lensing in real time</span>
+      </a>
+    </section>
+
+    <section class="panel reveal">
+      <p class="eyebrow">All Projects</p>
+      <h2>Everything Currently Showcased</h2>
+      <p class="subtitle">
+        Full portfolio snapshot from this site, including resume projects and interactive labs.
+      </p>
+      <div id="home-project-grid" class="projects-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Nicho Portfolio</p>
+  </footer>
+</body>
+</html>

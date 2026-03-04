@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-page="snake-lab">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake Lab | Nicho Portfolio Dashboard</title>
+  <meta name="description" content="Interactive Snake game demo with human and AI controller modes.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scripts/app.js"></script>
+  <script defer src="scripts/snake-lab.js"></script>
+</head>
+<body class="is-entering">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="index.html" data-nav-link>
+      <span class="brand-dot"></span>
+      <span>Nicho // Portfolio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" data-nav-link>Home</a>
+      <a href="projects.html" data-nav-link>Projects</a>
+      <a href="lab.html" data-nav-link>Black Hole Lab</a>
+      <a href="snake-lab.html" data-nav-link>Snake Lab</a>
+      <a href="about.html" data-nav-link>About</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section-card reveal">
+      <p class="eyebrow">Interactive Demo</p>
+      <h1 class="page-title">Snake Lab</h1>
+      <p class="subtitle">
+        Play manually or switch to AI modes inspired by your Python project (`human`, `random`, `algo`, `qlearn`).
+        Arrow keys or `WASD` move the snake.
+      </p>
+    </section>
+
+    <section class="snake-layout reveal">
+      <article class="snake-canvas-wrap">
+        <canvas id="snake-canvas" width="600" height="400" aria-label="Snake game canvas"></canvas>
+        <div class="snake-overlay">
+          <span id="snake-score">Score: 0</span>
+          <span id="snake-highscore">High Score: 0</span>
+          <span id="snake-status">Running</span>
+        </div>
+      </article>
+
+      <aside class="snake-controls panel">
+        <div class="control-group">
+          <label for="snake-mode">Controller</label>
+          <select id="snake-mode">
+            <option value="human" selected>Human</option>
+            <option value="algo">Algorithmic AI</option>
+            <option value="random">Random AI</option>
+            <option value="qlearn">Q-Learning RL</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="snake-speed">Speed (steps/sec)</label>
+          <input id="snake-speed" type="range" min="6" max="24" step="1" value="12">
+        </div>
+
+        <div class="control-group">
+          <label for="snake-wrap">Wrap Walls</label>
+          <input id="snake-wrap" type="checkbox" checked>
+        </div>
+
+        <div class="snake-btn-row">
+          <button id="snake-pause" class="btn btn-ghost" type="button">Pause</button>
+          <button id="snake-restart" class="btn btn-ghost" type="button">Restart</button>
+        </div>
+        <button id="snake-rl-load" class="btn btn-ghost" type="button" hidden>Load Project q_table</button>
+        <button id="snake-rl-reset" class="btn btn-ghost" type="button">Reset RL Training</button>
+
+        <p class="status" id="snake-help">Keyboard: Arrow keys / WASD</p>
+        <p class="status" id="snake-rl-stats">RL: episodes 0, epsilon 1.000, q-states 0</p>
+
+        <div class="dpad" aria-label="Touch controls">
+          <button type="button" data-dir="up">U</button>
+          <button type="button" data-dir="left">L</button>
+          <button type="button" data-dir="down">D</button>
+          <button type="button" data-dir="right">R</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Nicho Portfolio</p>
+  </footer>
+</body>
+</html>

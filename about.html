@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-page="about">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Nicho Portfolio Dashboard</title>
+  <meta name="description" content="About page for Nicho's portfolio dashboard.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scripts/app.js"></script>
+</head>
+<body class="is-entering">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="index.html" data-nav-link>
+      <span class="brand-dot"></span>
+      <span>Nicho // Portfolio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" data-nav-link>Home</a>
+      <a href="projects.html" data-nav-link>Projects</a>
+      <a href="lab.html" data-nav-link>Black Hole Lab</a>
+      <a href="snake-lab.html" data-nav-link>Snake Lab</a>
+      <a href="about.html" data-nav-link>About</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section-card reveal">
+      <p class="eyebrow">About Me</p>
+      <h1 class="page-title">Nicholas Wey</h1>
+      <p class="lead">
+        B.S. Computer Science candidate focused on robotics, reinforcement learning, and simulation-heavy systems.
+      </p>
+      <p class="subtitle">nicholas.wey111@gmail.com | (508) 654-5203 | Boulder, CO</p>
+    </section>
+
+    <section class="about-grid reveal">
+      <article class="panel">
+        <h2>Education</h2>
+        <ul class="detail-list">
+          <li>Bachelor of Science in Computer Science, University of Colorado Boulder</li>
+          <li>Graduation: May 2026</li>
+          <li>GPA: 3.5</li>
+        </ul>
+        <p class="subtitle">
+          Relevant Coursework: C++ Data Structures, Computer Systems, Software Dev Methods/Tools, Big Data Architecture,
+          Operating Systems, Artificial Intelligence, Data Science, Algorithms, Discrete Math, Principles of Programming Languages,
+          Robotics, Advanced Robotics.
+        </p>
+      </article>
+
+      <article class="panel">
+        <h2>Technical Skills</h2>
+        <ul class="detail-list">
+          <li>Programming Languages: Python, Java, Kotlin, C++, C, Dart, Go, HTML, CSS, JavaScript, x86 Assembly</li>
+          <li>Mobile / Android: Jetpack Compose, Navigation Compose, CameraX, Material 3, Coroutines/Flow, ViewModel, DataStore/SharedPrefs, Coil, Samsung Health SDK</li>
+          <li>Databases: PostgreSQL, NoSQL</li>
+          <li>Tools &amp; Technologies: Git, NVIDIA Isaac Sim/Lab, Flutter, OpenCV, gRPC, Reinforcement Learning, AutoDesk Fusion 360, Jupyter Notebooks</li>
+          <li>Software Development: Object-Oriented Programming, Prompt Engineering</li>
+          <li>Operating Systems: Windows, Mac OS, Linux (Ubuntu)</li>
+          <li>Cloud Services: Amazon Web Services, Microsoft Azure, Heroku, Google Cloud</li>
+          <li>Languages: Italian (Fluent)</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Selected Resume Projects</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>Capstone Project | Incubix Automated Sensor Package Mounting Via Drone</strong>
+          <p>University of Colorado Boulder, Boulder, CO</p>
+          <p>Set up an OpenCV line-segmentation pipeline (image preprocessing, edge detection, and line extraction for reliable lane/edge features).</p>
+          <p>Got the LiDAR working by connecting it to ROS 2 and confirming it&apos;s publishing live scan data.</p>
+        </div>
+        <div class="timeline-item">
+          <strong>Solo Project | Robotics Reinforcement Learning</strong>
+          <p>Independent Research Project</p>
+          <p>Trained a deep RL policy for Agility Cassie in NVIDIA Isaac Sim/Lab to achieve stable walking and standing with low drift and reliable push recovery under randomized external disturbances.</p>
+          <p>Built the simulation pipeline with on-the-fly disturbance injection, targeted reward shaping, and actuator tuning/action smoothing to promote natural, multi-joint coordination and robust balance.</p>
+        </div>
+        <div class="timeline-item">
+          <strong>Course Team Project | Robotics</strong>
+          <p>University of Colorado Boulder, Boulder, CO</p>
+          <p>Developed a Webots controller for the TIAGo robot that autonomously explores and maps a supermarket using LiDAR-based SLAM (BreezySLAM).</p>
+          <p>Detects colored blocks via OpenCV blob analysis, generates a configuration space, and plans collision-free routes with RRT and path smoothing, then executes proportional control-based waypoint navigation to traverse the environment and approach each target reliably.</p>
+        </div>
+        <div class="timeline-item">
+          <strong>Course Project | AI Snake Game</strong>
+          <p>University of Colorado Boulder, Boulder, CO</p>
+          <p>Developed a from-scratch reinforcement learning algorithm in Python to control a Snake game agent.</p>
+          <p>Implemented Q-learning with a pickled Q-table to store and update the learned policy, achieving better performance than an A* search-based solution.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Portfolio Direction</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>Applied Robotics + Autonomy</strong>
+          <p>Perception and planning pipelines that hold up under noise, disturbances, and dynamic conditions.</p>
+        </div>
+        <div class="timeline-item">
+          <strong>Reinforcement Learning Systems</strong>
+          <p>Policy training setups that emphasize stability, safety, and transfer-ready behavior rather than benchmark-only performance.</p>
+        </div>
+        <div class="timeline-item">
+          <strong>Interactive Simulations</strong>
+          <p>Browser and GPU demos that make technical systems visible, explainable, and easy to explore.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Nicho Portfolio</p>
+  </footer>
+</body>
+</html>

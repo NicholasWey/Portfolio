@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-page="projects">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Nicho Portfolio Dashboard</title>
+  <meta name="description" content="Project catalog for Nicho's software and simulation work.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="scripts/app.js"></script>
+  <script defer src="scripts/projects.js"></script>
+</head>
+<body class="is-entering">
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="transition-curtain" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="index.html" data-nav-link>
+      <span class="brand-dot"></span>
+      <span>Nicho // Portfolio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" data-nav-link>Home</a>
+      <a href="projects.html" data-nav-link>Projects</a>
+      <a href="lab.html" data-nav-link>Black Hole Lab</a>
+      <a href="snake-lab.html" data-nav-link>Snake Lab</a>
+      <a href="about.html" data-nav-link>About</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="section-card reveal">
+      <p class="eyebrow">Project Dashboard</p>
+      <h1 class="page-title">Current and Upcoming Builds</h1>
+      <p class="subtitle">
+        This page combines personal builds and selected resume projects across robotics,
+        reinforcement learning, perception, and simulation.
+      </p>
+    </section>
+
+    <section class="panel reveal">
+      <div id="project-grid" class="projects-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Nicho Portfolio</p>
+  </footer>
+</body>
+</html>
